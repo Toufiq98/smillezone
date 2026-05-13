@@ -1,0 +1,639 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smile Zone — Smart Dental Care Powered by AI</title>
+  <meta name="description" content="Premium AI-powered dental clinic. 24/7 AI call handling, automated booking, smart reminders, effortless patient care." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header id="navbar" class="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="logo">
+        <img width="40" height="40" src="https://i.ibb.co.com/QFrX3HR4/White-and-Red-Modern-Testimonial-Instagram-Post.png" alt="">
+      </a>
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <!-- <li><a href="#features">Features</a></li>
+          <li><a href="#how">How it works</a></li> -->
+          <li><a href="#about">About</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#testimonials">Reviews</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <a href="#contact" class="btn btn-primary nav-cta">Book Appointment</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <div class="bg-blob blob-1"></div>
+    <div class="bg-blob blob-2"></div>
+    <div class="container hero-grid">
+      <div class="hero-text reveal">
+        <span class="chip">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.8L20 10l-5.1 3.7L17 20l-5-3.7L7 20l2.1-6.3L4 10l6.1-1.2z"/></svg>
+          AI-powered dental experience
+        </span>
+        <h1>Welcome to <br> <span class="gradient-text">Smile Zone</span></h1>
+        <!-- <p class="lead">From appointment booking to smart reminders and 24/7 patient support — our AI handles the busy work so our dentists can focus on your smile.</p> -->
+        <div class="cta-row">
+          <a href="#contact" class="btn btn-primary">
+            Book Appointment
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+          <!-- <a href="#how" class="btn btn-ghost">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="2"/><circle cx="12" cy="5" r="2"/><path d="M12 7v4"/><line x1="8" y1="16" x2="8" y2="16"/><line x1="16" y1="16" x2="16" y2="16"/></svg>
+            Talk to AI Assistant
+          </a> -->
+        </div>
+        <div class="stats">
+          <div><strong>12k+</strong><span>Happy patients</span></div>
+          <div class="divider"></div>
+          <div><strong>24/7</strong><span>AI assistance</span></div>
+          <div class="divider"></div>
+          <div><strong>4.9★</strong><span>Avg. rating</span></div>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="glow"></div>
+        <div class="visual-card glass">
+          <svg viewBox="0 0 400 400" class="tooth-svg float" xmlns="http://www.w3.org/2000/svg" aria-label="AI dental illustration">
+            <defs>
+              <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#0EA5E9"/>
+                <stop offset="100%" stop-color="#10B981"/>
+              </linearGradient>
+              <radialGradient id="g2" cx="0.5" cy="0.5" r="0.5">
+                <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.25"/>
+                <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0"/>
+              </radialGradient>
+            </defs>
+            <circle cx="200" cy="200" r="180" fill="url(#g2)"/>
+            <!-- circuit lines -->
+            <g stroke="url(#g1)" stroke-width="1.5" fill="none" opacity="0.5">
+              <path d="M40 200 H110"/><circle cx="40" cy="200" r="3" fill="#0EA5E9"/>
+              <path d="M360 200 H290"/><circle cx="360" cy="200" r="3" fill="#10B981"/>
+              <path d="M70 100 L130 150"/><circle cx="70" cy="100" r="3" fill="#0EA5E9"/>
+              <path d="M330 100 L270 150"/><circle cx="330" cy="100" r="3" fill="#10B981"/>
+              <path d="M80 320 L140 270"/><circle cx="80" cy="320" r="3" fill="#10B981"/>
+              <path d="M320 320 L260 270"/><circle cx="320" cy="320" r="3" fill="#0EA5E9"/>
+            </g>
+            <!-- tooth -->
+            <path d="M200 90 C 150 90, 110 120, 110 175 C 110 215, 130 245, 140 285 C 148 318, 158 335, 175 335 C 188 335, 192 320, 196 295 C 199 278, 201 278, 204 295 C 208 320, 212 335, 225 335 C 242 335, 252 318, 260 285 C 270 245, 290 215, 290 175 C 290 120, 250 90, 200 90 Z"
+              fill="white" stroke="url(#g1)" stroke-width="3"/>
+            <path d="M170 150 C 180 135, 220 135, 230 150" stroke="#0EA5E9" stroke-width="2" fill="none" opacity="0.6"/>
+          </svg>
+        </div>
+
+        <div class="floating-card card-1 glass">
+          <span class="ic ic-green">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="2"/><circle cx="12" cy="5" r="2"/><path d="M12 7v4"/></svg>
+          </span>
+          <div>
+            <p class="t">AI booked your visit</p>
+            <p class="s">Tomorrow · 10:30 AM</p>
+          </div>
+        </div>
+        <div class="floating-card card-2 glass">
+          <span class="ic ic-blue">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.8L20 10l-5.1 3.7L17 20l-5-3.7L7 20l2.1-6.3L4 10l6.1-1.2z"/></svg>
+          </span>
+          <div>
+            <p class="t">Reminder sent</p>
+            <p class="s">Smart follow-up · 1h ago</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+ 
+
+  <!-- FEATURES -->
+  <!-- <section id="features" class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Features</p>
+        <h2>Everything your clinic needs, <span class="gradient-text">automated</span>.</h2>
+        <p class="muted">A modern stack built for dental clinics — designed to feel effortless for both patients and your team.</p>
+      </div>
+      <div class="grid-4">
+        <div class="feature reveal">
+          <div class="f-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.37 1.9.72 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.35 1.85.59 2.81.72A2 2 0 0 1 22 16.92z"/></svg></div>
+          <h3>24/7 AI Call Handling</h3>
+          <p>Our AI assistant answers patient calls anytime, in natural conversation.</p>
+        </div>
+        <div class="feature reveal">
+          <div class="f-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/><polyline points="9 16 11 18 15 14"/></svg></div>
+          <h3>Automated Booking</h3>
+          <p>Appointments scheduled instantly — synced with the dentist's calendar.</p>
+        </div>
+        <div class="feature reveal">
+          <div class="f-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg></div>
+          <h3>Smart Reminders</h3>
+          <p>Friendly SMS &amp; email follow-ups so patients never miss a visit.</p>
+        </div>
+        <div class="feature reveal">
+          <div class="f-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg></div>
+          <h3>Patient Data Management</h3>
+          <p>Secure records, history, and insights — organized automatically.</p>
+        </div>
+      </div>
+    </div>
+  </section> -->
+
+  
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <div class="container about-grid">
+      <div class="reveal">
+        <p class="eyebrow">About the clinic</p>
+        <h2>Where modern dentistry meets <span class="gradient-text">intelligent care</span></h2>
+        <p class="muted">At Smile Zone Dental, we blend warm patient care with thoughtful technology. Our AI-powered workflows free our team from repetitive admin so they can be fully present with you. The result: appointments that fit your life, gentle reminders that respect your time, and a smile you'll love.</p>
+        <div class="badges">
+          <div class="badge"><span class="b-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span> Trusted &amp; certified</div>
+          <div class="badge"><span class="b-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></span> Patient-first care</div>
+          <div class="badge"><span class="b-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="2" x2="9" y2="4"/><line x1="15" y1="2" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="22"/><line x1="15" y1="20" x2="15" y2="22"/><line x1="20" y1="9" x2="22" y2="9"/><line x1="20" y1="14" x2="22" y2="14"/><line x1="2" y1="9" x2="4" y2="9"/><line x1="2" y1="14" x2="4" y2="14"/></svg></span> Modern technology</div>
+        </div>
+      </div>
+      <div class="stats-grid reveal">
+        <div class="stat-card stat-primary"><strong>15+</strong><span>Years of experience</span></div>
+        <div class="stat-card mt"><strong class="gradient-text">98%</strong><span>Patient satisfaction</span></div>
+        <div class="stat-card"><strong class="gradient-text">12k</strong><span>Smiles transformed</span></div>
+        <div class="stat-card stat-secondary mt"><strong>24/7</strong><span>AI support, always on</span></div>
+      </div>
+    </div>
+  </section>
+
+   <!--Pricing-->
+  <section id="pricing">
+    <div class="container">
+
+      <div class="section-header">
+        <span class="tag">SmileZone Dental Clinic</span>
+        <h1>Treatment Pricing</h1>
+        <p>
+          Transparent and affordable dental care pricing for all treatments.
+          Choose your treatment category below to explore available services.
+        </p>
+      </div>
+
+      <div class="pricing-grid">
+
+        <!-- Periodontal -->
+        <div class="pricing-card">
+          <div class="card-header">
+            <h2>Periodontal Treatment</h2>
+          </div>
+
+          <div class="service-list">
+
+            <div class="service-item">
+              <span>Scaling</span>
+              <strong>৳500</strong>
+            </div>
+
+            <div class="service-item">
+              <span>Polishing</span>
+              <strong>৳500</strong>
+            </div>
+
+            <div class="service-item">
+              <span>Deep Curettage</span>
+              <strong>৳500</strong>
+            </div>
+
+            <div class="service-item">
+              <span>Teeth Grinding</span>
+              <strong>৳500</strong>
+            </div>
+
+            <div class="service-item">
+              <span>Periodontal Surgery</span>
+              <strong>৳2500</strong>
+            </div>
+
+            <div class="service-item">
+              <span>Gum Treatment</span>
+              <strong>৳10000</strong>
+            </div>
+
+            <div class="service-item">
+              <span>Tooth Whitening</span>
+              <strong>৳10000</strong>
+            </div>
+
+            <div class="service-item">
+              <span>Temporary Crown</span>
+              <strong>৳500</strong>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Oral Surgical -->
+        <div class="pricing-card">
+          <div class="card-header">
+            <h2>Oral Surgical Treatment</h2>
+          </div>
+
+          <div class="service-list">
+
+            <div class="service-item">
+              <span>Extraction Normal</span>
+              <strong>৳1500</strong>
+            </div>
+
+            <div class="service-item">
+              <span>Mobile Tooth Extraction</span>
+              <strong>৳800</strong>
+            </div>
+
+            <div class="service-item">
+              <span>BDR Tooth Extraction</span>
+              <strong>৳1500</strong>
+            </div>
+
+            <div class="service-item">
+              <span>Stitch (Per)</span>
+              <strong>৳300</strong>
+            </div>
+
+            <div class="service-item">
+              <span>Surgical Extraction</span>
+              <strong>৳5000 - ৳7000</strong>
+            </div>
+
+            <div class="service-item">
+              <span>Enucleation</span>
+              <strong>৳3000 - ৳5000</strong>
+            </div>
+
+            <div class="service-item">
+              <span>Apicectomy</span>
+              <strong>৳3000</strong>
+            </div>
+
+            <div class="service-item">
+              <span>Operculectomy</span>
+              <strong>৳3000</strong>
+            </div>
+
+            <div class="service-item">
+              <span>3rd Water Extraction</span>
+              <strong>৳3000</strong>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Endodontic -->
+        <div class="pricing-card">
+          <div class="card-header">
+            <h2>Endodontic Treatment</h2>
+          </div>
+
+          <div class="service-list">
+
+            <div class="service-item">
+              <span>Temporary Filling</span>
+              <strong>৳300</strong>
+            </div>
+
+            <div class="service-item">
+              <span>Permanent Filling</span>
+              <strong>৳1500</strong>
+            </div>
+
+            <div class="service-item">
+              <span>Laser Filling</span>
+              <strong>৳2000</strong>
+            </div>
+
+            <div class="service-item">
+              <span>Advance Filling</span>
+              <strong>৳3000</strong>
+            </div>
+
+            <div class="service-item">
+              <span>Indirect Pulp Capping</span>
+              <strong>৳3000</strong>
+            </div>
+
+            <div class="service-item">
+              <span>Direct Pulp Capping</span>
+              <strong>৳4000</strong>
+            </div>
+
+            <div class="service-item">
+              <span>Vital Pulp Therapy</span>
+              <strong>৳4500</strong>
+            </div>
+
+            <div class="service-item">
+              <span>Root Canal Treatment</span>
+              <strong>৳7000</strong>
+            </div>
+
+            <div class="service-item">
+              <span>Fiber Post</span>
+              <strong>৳2000</strong>
+            </div>
+
+            <div class="service-item">
+              <span>Fiber Bridge</span>
+              <strong>৳20000</strong>
+            </div>
+
+            <div class="service-item">
+              <span>Composite Whitening (3 to 3)</span>
+              <strong>৳12000</strong>
+            </div>
+
+            <div class="service-item">
+              <span>Composite Veneer Direct (Per Tooth)</span>
+              <strong>৳6000</strong>
+            </div>
+
+            <div class="service-item">
+              <span>Composite Veneer Indirect (Per Crown)</span>
+              <strong>৳4000</strong>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Prosthesis -->
+        <div class="pricing-card">
+          <div class="card-header">
+            <h2>Prosthesis Treatment</h2>
+          </div>
+
+          <div class="service-list">
+
+            <div class="service-item">
+              <span>Crown Normal</span>
+              <strong>৳3000</strong>
+            </div>
+
+            <div class="service-item">
+              <span>Crown Advance</span>
+              <strong>৳5000</strong>
+            </div>
+
+            <div class="service-item">
+              <span>Crown Zirconia</span>
+              <strong>৳15000</strong>
+            </div>
+
+            <div class="service-item">
+              <span>Partial Denture Normal</span>
+              <strong>৳2000</strong>
+            </div>
+
+            <div class="service-item">
+              <span>Partial Denture Flexible</span>
+              <strong>৳4000</strong>
+            </div>
+
+            <div class="service-item">
+              <span>Implant</span>
+              <strong>৳60000 - ৳80000</strong>
+            </div>
+
+            <div class="service-item">
+              <span>Implant Supported Bridge</span>
+              <strong>৳20000</strong>
+            </div>
+
+            <div class="service-item">
+              <span>Crown Lengthening</span>
+              <strong>৳2000</strong>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Pediatric -->
+        <div class="pricing-card">
+          <div class="card-header">
+            <h2>Pediatric Treatment</h2>
+          </div>
+
+          <div class="service-list">
+
+            <div class="service-item">
+              <span>Pulpectomy</span>
+              <strong>৳3500</strong>
+            </div>
+
+            <div class="service-item">
+              <span>Pulpotomy</span>
+              <strong>৳2500</strong>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Orthodontics -->
+        <div class="pricing-card">
+          <div class="card-header">
+            <h2>Orthodontics Treatment</h2>
+          </div>
+
+          <div class="service-list">
+
+            <div class="service-item">
+              <span>Orthodontic Treatment</span>
+              <strong>৳60000 - ৳120000</strong>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials" class="section section-alt">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Testimonials</p>
+        <h2>Loved by patients <span class="gradient-text">across the city</span></h2>
+      </div>
+      <div class="grid-3">
+        <article class="review reveal">
+          <div class="stars">★★★★★</div>
+          <p>"Smile Zone Dental is an excellent clinic with a clean environment and modern facilities. The doctor is highly skilled, explains every step clearly, and ensures complete patient comfort."</p>
+          <div class="reviewer"><span class="avatar">S</span><div><p class="t">Iqbal Mahmuoud Siraj</p><p class="s">Patient · 2 years</p></div></div>
+        </article>
+        <article class="review reveal">
+          <div class="stars">★★★★★</div>
+          <p>"Highly professional dr. Fahim and dr. Nadia Tanjum with excellent behavior."</p>
+          <div class="reviewer"><span class="avatar">J</span><div><p class="t">Md Rifat</p><p class="s">Patient · 1 year</p></div></div>
+        </article>
+        <article class="review reveal">
+          <div class="stars">★★★★★</div>
+          <p>"Very satisfied with the dental service and Highly recommended."</p>
+          <div class="reviewer"><span class="avatar">J</span><div><p class="t">Md Jisan</p><p class="s">Patient · 1 year</p></div></div>
+        </article>
+        <article class="review reveal">
+          <div class="stars">★★★★</div>
+          <p>"Highly recommended dental clinic with professional and friendly service."</p>
+          <div class="reviewer"><span class="avatar">A</span><div><p class="t">Md Nahidul</p><p class="s">Patient · 3 years</p></div></div>
+        </article>
+        <article class="review reveal">
+          <div class="stars">★★★★★</div>
+          <p>"The dentist is highly professional and experienced"</p>
+          <div class="reviewer"><span class="avatar">A</span><div><p class="t">Tarek Jia</p><p class="s">Patient · 3 years</p></div></div>
+        </article>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="appointment" class="section">
+  <div class="container contact-grid">
+
+    <!-- LEFT INFO -->
+    <div class="contact-info reveal">
+      <p class="eyebrow light">Appointment</p>
+      <h2>Book your dental appointment</h2>
+      <p>Select your doctor, service, and preferred time. Our AI confirms instantly.</p>
+
+      <ul class="info-list">
+        <li>
+          <span class="i-icon">🕒</span>
+          <div>
+            <p class="lbl">Working Hours</p>
+            <p class="val">9:00 AM – 9:00 PM</p>
+          </div>
+        </li>
+        <li>
+          <span class="i-icon">📍</span>
+          <div>
+            <p class="lbl">Location</p>
+            <p class="val">Kolatoli</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+
+    <!-- FORM -->
+    <form id="appointmentForm" class="contact-form reveal">
+
+      <div class="field">
+        <label for="name">Full Name</label>
+        <input id="name" name="name" type="text" placeholder="Jane Doe" required />
+      </div>
+
+      <div class="field">
+        <label for="phone">Phone Number</label>
+        <input id="phone" name="phone" type="tel" placeholder="+880..." required />
+      </div>
+
+      <!-- Doctor Selection -->
+      <div class="field">
+        <label for="doctor">Choose Doctor</label>
+        <select id="doctor" name="doctor" required>
+          <option value="">Select a doctor</option>
+          <option value="dr_smith">Dr. Nadia Tanjum Oishorjo</option>
+          <option value="dr_john">Dr. H M Fahim Iftekhar</option>
+          
+        </select>
+      </div>
+
+      <!-- Service Selection -->
+      <div class="field">
+        <label for="service">Dental Service</label>
+        <select id="service" name="service" required>
+          <option value="">Select a service</option>
+          <option value="cleaning">Teeth Cleaning</option>
+          <option value="whitening">Teeth Whitening</option>
+          <option value="braces">Braces Consultation</option>
+          <option value="implant">Dental Implant</option>
+        </select>
+      </div>
+
+      <!-- Date -->
+      <div class="field">
+        <label for="date">Select Date</label>
+        <input id="date" name="date" type="date" required />
+      </div>
+
+      <!-- Time -->
+      <div class="field">
+        <label for="time">Select Time</label>
+        <input id="time" name="time" type="time" required />
+      </div>
+
+      <!-- Message -->
+      <div class="field">
+        <label for="message">Additional Notes</label>
+        <textarea id="message" name="message" rows="3" placeholder="Any special request..."></textarea>
+      </div>
+
+      <button type="submit" class="btn btn-primary btn-block" id="submitBtn">
+        Book Appointment
+      </button>
+
+      <p class="form-status" id="formStatus"></p>
+    </form>
+
+  </div>
+</section>
+
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#home" class="logo"><span class="logo-mark"><img src="https://i.ibb.co.com/QFrX3HR4/White-and-Red-Modern-Testimonial-Instagram-Post.png" alt=""></span> Smile Zone<span class="dot">.</span></a>
+        <p class="muted small">Smile Zone, where your comfort, confidence, and oral health come first.</p>
+        <div class="socials">
+          <a href="#" aria-label="Facebook"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+          
+        </div>
+      </div>
+      <div>
+        <p class="f-title">Quick links</p>
+        <ul class="f-links">
+          <!-- <li><a href="#features">Features</a></li>
+          <li><a href="#how">How it works</a></li> -->
+          <li><a href="#about">About</a></li>
+          <li><a href="#testimonials">Reviews</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="f-title">Contact</p>
+        <ul class="f-links">
+          <li> 01521-329282</li>
+          <li>smilezone@dental.ai</li>
+          <li>Kolatoli</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container copyright">
+      <p>© <span id="year"></span> SmileZone Dental. All rights reserved.</p>
+      <p>Crafted with care </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
